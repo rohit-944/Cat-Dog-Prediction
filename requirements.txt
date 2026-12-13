@@ -1,0 +1,8 @@
+﻿# Python 3.10 (required by tensorflow-directml-plugin)
+tensorflow-cpu==2.10.0
+tensorflow-directml-plugin==0.4.0.dev230202
+numpy==1.23.5
+protobuf==3.19.6
+opencv-python==4.11.0.86
+matplotlib==3.10.9
+ipykernel==7.3.0
