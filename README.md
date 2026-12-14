@@ -55,8 +55,8 @@ You should see `GPU:0`. Install the latest AMD Adrenalin driver if no GPU is lis
 ## Dataset
 
 The images are not stored in Git (about 25,000 JPGs, ~800 MB). Download the
-[Kaggle Dogs vs. Cats](https://www.kaggle.com/c/dogs-vs-cats) dataset (or Microsoft's
-Cats and Dogs dataset) and place the images like this:
+[Dog and Cat Classification Dataset](https://www.kaggle.com/datasets/bhavikjikadara/dog-and-cat-classification-dataset)
+from Kaggle and place the images like this:
 
 ```
 Datasets/Cat/*.jpg
